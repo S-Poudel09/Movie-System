@@ -1,0 +1,296 @@
+/* premium_theme.css - Dark Elegant "Princess" Edition */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --bg-deep: #0f111a;
+    --bg-surface: #1a1d2d;
+    --bg-card: rgba(30, 41, 59, 0.75);
+    --primary: #a87fff;
+    --primary-glow: rgba(168, 127, 255, 0.5);
+    --secondary: #ff85c1;
+    --secondary-glow: rgba(255, 133, 193, 0.4);
+    --accent: #33e1ff;
+    --text-main: #ffffff;
+    --text-muted: #cbd5e1;
+    --border: rgba(255, 255, 255, 0.25);
+    --glass-border: rgba(255, 255, 255, 0.35);
+    --success: #10b981;
+    --danger: #f43f5e;
+    --warning: #f59e0b;
+    --gold: #fbbf24;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: var(--bg-deep);
+    background-image: 
+        radial-gradient(circle at 10% 10%, rgba(155, 109, 255, 0.12) 0%, transparent 40%),
+        radial-gradient(circle at 90% 90%, rgba(255, 109, 179, 0.12) 0%, transparent 40%),
+        radial-gradient(circle at 50% 50%, rgba(0, 212, 255, 0.05) 0%, transparent 60%);
+    background-attachment: fixed;
+    margin: 0;
+    padding: 0;
+    color: var(--text-main);
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, .card-title {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+}
+
+.form-label {
+    color: #ffffff !important;
+    font-weight: 600;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.8rem;
+    display: block;
+    opacity: 0.9;
+}
+
+.form-control, .form-select {
+    background: rgba(15, 23, 42, 0.4) !important;
+    border: 1px solid var(--glass-border) !important;
+    border-radius: 12px !important;
+    color: #ffffff !important;
+    padding: 0.8rem 1.2rem !important;
+    font-size: 0.95rem !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    box-shadow: inset 0 2px 4px rgba(0,0,0,0.1) !important;
+}
+
+.form-control:focus, .form-select:focus {
+    background: rgba(15, 23, 42, 0.6) !important;
+    border-color: var(--primary) !important;
+    box-shadow: 0 0 0 4px var(--primary-glow) !important;
+    transform: translateY(-1px);
+}
+
+.form-control::placeholder {
+    color: rgba(255, 255, 255, 0.4) !important;
+}
+
+.input-group-text {
+    background: rgba(15, 23, 42, 0.3) !important;
+    border: 1px solid var(--glass-border) !important;
+    border-right: none !important;
+    border-radius: 12px 0 0 12px !important;
+    color: var(--text-muted) !important;
+    padding: 0 1.2rem !important;
+}
+
+.input-group .form-control {
+    border-radius: 0 12px 12px 0 !important;
+}
+
+.form-select option {
+    background-color: #1e293b;
+    color: #ffffff;
+    padding: 10px;
+}
+
+/* --- Advanced Progress System --- */
+.progress-advanced {
+    background: rgba(15, 23, 42, 0.6) !important;
+    border: 1px solid var(--glass-border);
+    border-radius: 100px;
+    height: 12px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: inset 0 2px 4px rgba(0,0,0,0.3);
+}
+
+.progress-bar-glow {
+    position: relative;
+    overflow: hidden;
+    border-radius: 100px;
+}
+
+.progress-bar-glow::after {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+    animation: sweep 2s infinite;
+}
+
+@keyframes sweep {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(100%); }
+}
+
+/* --- Premium Glass Cards --- */
+.card-premium {
+    background: var(--bg-card) !important;
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid var(--glass-border) !important;
+    border-radius: 28px !important;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+    transition: all 0.5s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.card-premium:hover {
+    transform: translateY(-8px);
+    border-color: rgba(155, 109, 255, 0.4) !important;
+    box-shadow: 0 40px 60px -20px rgba(155, 109, 255, 0.15);
+}
+
+/* --- Advanced Typography --- */
+.form-control, .form-select {
+    background: #0f172a !important; /* Solid dark background to prevent bleed */
+    border: 1px solid var(--glass-border) !important;
+    border-radius: 12px !important;
+    color: #ffffff !important;
+    padding: 0.8rem 1.2rem !important;
+    font-size: 0.95rem !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    box-shadow: inset 0 2px 4px rgba(0,0,0,0.5) !important;
+}
+
+/* Fix for Chrome autofill white background */
+input:-webkit-autofill,
+input:-webkit-autofill:hover, 
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+    -webkit-box-shadow: 0 0 0 30px #0f172a inset !important;
+    -webkit-text-fill-color: white !important;
+}
+
+.form-control:focus, .form-select:focus {
+    background: #1e293b !important;
+    border-color: var(--primary) !important;
+    box-shadow: 0 0 0 4px var(--primary-glow) !important;
+    transform: translateY(-1px);
+}
+
+.form-control::placeholder {
+    color: rgba(255, 255, 255, 0.5) !important;
+}
+
+.text-gradient-gold {
+    background: linear-gradient(135deg, #fbbf24, #f59e0b);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.3));
+}
+
+.text-gradient-primary {
+    background: linear-gradient(135deg, #c084fc, #818cf8);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 700;
+}
+
+.text-primary { color: var(--primary) !important; }
+.text-info { color: var(--accent) !important; }
+.text-muted { color: var(--text-muted) !important; }
+
+.bg-primary { background-color: var(--primary) !important; }
+.bg-info { background-color: var(--accent) !important; color: #000 !important; }
+.bg-success { background-color: var(--success) !important; }
+.bg-danger { background-color: var(--danger) !important; }
+.bg-warning { background-color: var(--warning) !important; color: #000 !important; }
+
+/* --- Advanced Table Design --- */
+.table-premium {
+    border-collapse: separate;
+    border-spacing: 0 8px;
+    width: 100%;
+}
+
+.table-premium thead th {
+    background: transparent !important;
+    color: var(--text-muted);
+    font-size: 0.75rem;
+    font-weight: 800;
+    padding: 1.5rem 1.5rem !important;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+.table-premium tbody tr {
+    background: rgba(30, 41, 59, 0.4);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    border-radius: 12px;
+    transition: all 0.3s;
+}
+
+.table-premium tbody tr:hover {
+    background: rgba(155, 109, 255, 0.08) !important;
+    transform: scale(1.01);
+}
+
+.table-premium tbody td {
+    padding: 1.5rem !important;
+    border: none !important;
+    vertical-align: middle;
+    color: var(--text-main) !important;
+}
+
+.table-premium tbody td:first-child { border-radius: 16px 0 0 16px; }
+.table-premium tbody td:last-child { border-radius: 0 16px 16px 0; }
+
+/* --- Special Report Components --- */
+.report-pills {
+    background: rgba(15, 23, 42, 0.4);
+    border-radius: 100px;
+    padding: 0.5rem;
+    border: 1px solid var(--border);
+}
+
+.report-pill-link {
+    border-radius: 100px !important;
+    padding: 0.8rem 1.5rem !important;
+    font-weight: 600 !important;
+}
+
+/* --- Global Navbar Enhancements --- */
+.premium-nav {
+    background: rgba(15, 17, 26, 0.8);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--glass-border);
+}
+
+/* --- Animated Icons --- */
+.fa-beat-slow {
+    animation: fa-beat 3s infinite linear;
+}
+
+@keyframes fa-beat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+}
+
+/* --- Responsive Helpers --- */
+@media (max-width: 991px) {
+    .container { padding: 1rem; }
+}
+
+/* --- Button Glow Effects --- */
+.btn-glow {
+    position: relative;
+    z-index: 1;
+}
+
+.btn-glow::before {
+    content: '';
+    position: absolute;
+    top: -2px; left: -2px; right: -2px; bottom: -2px;
+    background: linear-gradient(45deg, var(--primary), var(--secondary), var(--accent));
+    z-index: -1;
+    border-radius: 16px;
+    filter: blur(8px);
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.btn-glow:hover::before {
+    opacity: 0.6;
+}

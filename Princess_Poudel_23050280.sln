@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36717.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Princess_Poudel_23050280", "Princess_Poudel_23050280\Princess_Poudel_23050280.csproj", "{03B90CE2-D4ED-4B2C-AA8F-364B9BF5D91B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{03B90CE2-D4ED-4B2C-AA8F-364B9BF5D91B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{03B90CE2-D4ED-4B2C-AA8F-364B9BF5D91B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{03B90CE2-D4ED-4B2C-AA8F-364B9BF5D91B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{03B90CE2-D4ED-4B2C-AA8F-364B9BF5D91B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5F09C8D8-A8F6-43C6-96C6-310465BBDB11}
+	EndGlobalSection
+EndGlobal
